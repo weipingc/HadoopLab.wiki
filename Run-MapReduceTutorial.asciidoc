@@ -6,5 +6,5 @@ $ type hadoop
 $ hadoop com.sun.tools.javac.Main WordCount.java
 $ hadoop fs -ls /tmp/input/
 $ hadoop fs -cat /tmp/input/file01
-$ hadoop jar target/MapReduceTutorial.jar  com.hadoop.training.examples.wordcount.WC  /tmp/input  /tmp/output
+$ hadoop jar target/MapReduceTutorial.jar com.hadoop.training.examples.wordcount.WC /tmp/input /tmp/output
 ----
